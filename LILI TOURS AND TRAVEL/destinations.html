@@ -1,4 +1,483 @@
-<!DOCTYPE html>
+<!DOCTYPE html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations - LILI TOURS AND TRAVEL</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#000000',
+            accent: '#16a34a',
+            darkgreen: '#14532d'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .whatsapp-float {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      z-index: 100;
+      background: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      transition: transform 0.2s;
+    }
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-black text-white sticky top-0 z-50 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="https://pbs.twimg.com/profile_images/2137498016772771840/gKD_U-nB.jpg" 
+             alt="LILI TOURS AND TRAVEL" class="h-12 w-12 rounded-full object-cover border-2 border-green-500">
+        <span class="font-bold text-lg tracking-wide">LILI TOURS AND TRAVEL</span>
+      </a>
+      <div class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="index.html" class="hover:text-green-400">Home</a>
+        <a href="about.html" class="hover:text-green-400">About</a>
+        <a href="destinations.html" class="text-green-400">Destinations</a>
+        <a href="booking.html" class="hover:text-green-400">Booking</a>
+        <a href="contact.html" class="hover:text-green-400">Contact</a>
+      </div>
+      <a href="booking.html" class="bg-green-600 hover:bg-green-700 px-4 py-2 rounded-full text-sm font-semibold">Book Now</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="bg-black text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Uganda Destinations & Safari Packages</h1>
+      <p class="text-lg text-gray-300 max-w-2xl mx-auto">Discover the Pearl of Africa with our carefully designed tours. All prices are fixed for 2027 (per person sharing).</p>
+    </div>
+  </section>
+
+  <!-- Destinations Grid -->
+  <section class="max-w-7xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold text-center mb-12 text-black">Our Safari Packages</h2>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- LT-G3 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://cdn.pixabay.com/photo/2023/01/09/22/05/gorilla-7708352_1280.jpg" alt="Bwindi Mountain Gorilla" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Bwindi Gorilla Trekking</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-G3</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">3 Days | From <span class="text-green-700 font-bold text-lg">$1,650</span></p>
+          <p class="text-gray-700 text-sm mb-4">Experience mountain gorillas in Bwindi Impenetrable Forest. Optional Batwa cultural walk.</p>
+          <a href="#lt-g3" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+      <!-- LT-BW4 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://cdn.pixabay.com/photo/2023/01/09/22/05/gorilla-7708352_1280.jpg" alt="Bwindi Gorilla & Batwa" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Bwindi Gorilla & Batwa</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-BW4</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">4 Days | From <span class="text-green-700 font-bold text-lg">$1,950</span></p>
+          <p class="text-gray-700 text-sm mb-4">Gorilla trekking + Batwa cultural trail and forest walk.</p>
+          <a href="#lt-bw4" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+      <!-- LT-QE3 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Queen_Elizabeth_national_park.jpg" alt="Queen Elizabeth National Park" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Queen Elizabeth Safari</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-QE3</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">3 Days | From <span class="text-green-700 font-bold text-lg">$980</span></p>
+          <p class="text-gray-700 text-sm mb-4">Game drives and famous Kazinga Channel boat safari.</p>
+          <a href="#lt-qe3" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+      <!-- LT-QE4 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Queen_Elizabeth_national_park.jpg" alt="Queen Elizabeth Full Experience" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Queen Elizabeth Full Experience</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-QE4</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">4 Days | From <span class="text-green-700 font-bold text-lg">$1,250</span></p>
+          <p class="text-gray-700 text-sm mb-4">Includes Ishasha sector for tree-climbing lions.</p>
+          <a href="#lt-qe4" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+      <!-- LT-MF3 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Murchison_Falls%2C_Uganda_01.jpg" alt="Murchison Falls" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Murchison Falls Safari</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-MF3</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">3 Days | From <span class="text-green-700 font-bold text-lg">$1,150</span></p>
+          <p class="text-gray-700 text-sm mb-4">Nile boat cruise, game drives & Ziwa rhinos.</p>
+          <a href="#lt-mf3" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+      <!-- LT-MF4 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Murchison_Falls%2C_Uganda_01.jpg" alt="Murchison Falls Explorer" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Murchison Falls Explorer</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-MF4</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">4 Days | From <span class="text-green-700 font-bold text-lg">$1,450</span></p>
+          <p class="text-gray-700 text-sm mb-4">Extended game drives + top of the falls visit.</p>
+          <a href="#lt-mf4" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+      <!-- LT-KB4 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Chimpanzees_of_Kibale_National_Park.jpg" alt="Kibale Chimpanzees" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Kibale Chimps & Bigodi</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-KB4</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">4 Days | From <span class="text-green-700 font-bold text-lg">$1,280</span></p>
+          <p class="text-gray-700 text-sm mb-4">Chimpanzee tracking + Bigodi wetland walk.</p>
+          <a href="#lt-kb4" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+      <!-- LT-LM4 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/B%C3%BAfalo_cafre_%28Syncerus_caffer%29%2C_parque_nacional_del_Lago_Mburo%2C_Uganda%2C_2024-02-01%2C_DD_58.jpg/1280px-B%C3%BAfalo_cafre_%28Syncerus_caffer%29%2C_parque_nacional_del_Lago_Mburo%2C_Uganda%2C_2024-02-01%2C_DD_58.jpg" alt="Lake Mburo National Park" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Lake Mburo Adventure</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-LM4</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">4 Days | From <span class="text-green-700 font-bold text-lg">$1,050</span></p>
+          <p class="text-gray-700 text-sm mb-4">Walking safari, boat ride & optional horseback.</p>
+          <a href="#lt-lm4" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+      <!-- LT-RW5 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://geographyatlas.com/assets/locations/mountains/rwenzori-mountains.webp" alt="Rwenzori Mountains" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Rwenzori Mountains Hiking</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-RW5</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">5 Days | From <span class="text-green-700 font-bold text-lg">$1,850</span></p>
+          <p class="text-gray-700 text-sm mb-4">Central Circuit trek with guides and porters.</p>
+          <a href="#lt-rw5" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+      <!-- LT-KD5 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Ansicht_der_Savanne_im_Kidepo_Valley_Nationalpark.jpg/1280px-Ansicht_der_Savanne_im_Kidepo_Valley_Nationalpark.jpg" alt="Kidepo Valley" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Kidepo Valley Wilderness</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-KD5</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">5 Days | From <span class="text-green-700 font-bold text-lg">$2,150</span></p>
+          <p class="text-gray-700 text-sm mb-4">Remote wilderness, game drives & Karamojong culture.</p>
+          <a href="#lt-kd5" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+      <!-- LT-JN3 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Source_of_the_Nile%2C_Jinja_Uganda.jpg" alt="Source of the Nile Jinja" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Jinja Source of the Nile</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-JN3</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">3 Days | From <span class="text-green-700 font-bold text-lg">$780</span></p>
+          <p class="text-gray-700 text-sm mb-4">Source of the Nile, boat ride & optional adventure activities.</p>
+          <a href="#lt-jn3" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+      <!-- LT-SS3 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Sipi_Falls%2C_Uganda.jpg" alt="Sipi Falls Uganda" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Sipi Falls & Mt Elgon</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-SS3</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">3 Days | From <span class="text-green-700 font-bold text-lg">$690</span></p>
+          <p class="text-gray-700 text-sm mb-4">Waterfalls, coffee tours and scenic hiking.</p>
+          <a href="#lt-ss3" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+      <!-- LT-C7 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://cdn.pixabay.com/photo/2023/01/09/22/05/gorilla-7708352_1280.jpg" alt="Classic Uganda Circuit" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Classic Uganda Circuit</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-C7</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">7 Days | From <span class="text-green-700 font-bold text-lg">$2,850</span></p>
+          <p class="text-gray-700 text-sm mb-4">Gorillas + Chimps + Queen Elizabeth – our most popular package.</p>
+          <a href="#lt-c7" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+      <!-- LT-FW9 -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Murchison_Falls%2C_Uganda_01.jpg" alt="Ultimate Uganda Circuit" class="w-full h-56 object-cover">
+        <div class="p-6">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="text-xl font-bold">Ultimate Uganda Circuit</h3>
+            <span class="bg-green-100 text-green-800 text-xs font-bold px-2 py-1 rounded">LT-FW9</span>
+          </div>
+          <p class="text-sm text-gray-600 mb-3">9 Days | From <span class="text-green-700 font-bold text-lg">$3,950</span></p>
+          <p class="text-gray-700 text-sm mb-4">Murchison + Kibale + Queen + Bwindi + Lake Mburo.</p>
+          <a href="#lt-fw9" class="text-green-600 font-semibold hover:underline">View Itinerary →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Detailed Itineraries Section -->
+  <section class="bg-gray-100 py-16">
+    <div class="max-w-5xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Detailed Day-by-Day Itineraries</h2>
+
+      <!-- LT-G3 -->
+      <div id="lt-g3" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-G3 — 3-Day Bwindi Gorilla Trekking</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$1,650</strong> per person (2 sharing) • Gorilla permit extra</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Pick up from Kampala/Entebbe. Drive to Bwindi Impenetrable National Park (8–10 hrs). Overnight near the park.</li>
+          <li><strong>Day 2:</strong> Early morning gorilla trekking. Afternoon optional Batwa cultural experience.</li>
+          <li><strong>Day 3:</strong> Breakfast and drive back to Kampala/Entebbe.</li>
+        </ul>
+      </div>
+
+      <!-- LT-BW4 -->
+      <div id="lt-bw4" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-BW4 — 4-Day Bwindi Gorilla & Batwa</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$1,950</strong> per person (2 sharing) • Gorilla permit extra</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Transfer from Kampala to Bwindi. Afternoon nature walk or relax.</li>
+          <li><strong>Day 2:</strong> Gorilla trekking. Evening free.</li>
+          <li><strong>Day 3:</strong> Full Batwa cultural trail and forest walk with local guides.</li>
+          <li><strong>Day 4:</strong> Return to Kampala/Entebbe.</li>
+        </ul>
+      </div>
+
+      <!-- LT-QE3 -->
+      <div id="lt-qe3" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-QE3 — 3-Day Queen Elizabeth Safari</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$980</strong> per person (2 sharing)</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Drive to Queen Elizabeth National Park. Afternoon game drive.</li>
+          <li><strong>Day 2:</strong> Morning game drive + afternoon Kazinga Channel boat safari.</li>
+          <li><strong>Day 3:</strong> Morning game drive then return to Kampala.</li>
+        </ul>
+      </div>
+
+      <!-- LT-QE4 -->
+      <div id="lt-qe4" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-QE4 — 4-Day Queen Elizabeth Full Experience</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$1,250</strong> per person (2 sharing)</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Kampala → Queen Elizabeth. Afternoon game drive in Kasenyi.</li>
+          <li><strong>Day 2:</strong> Game drive + Kazinga Channel boat cruise.</li>
+          <li><strong>Day 3:</strong> Drive to Ishasha sector for tree-climbing lions.</li>
+          <li><strong>Day 4:</strong> Morning activity and return to Kampala.</li>
+        </ul>
+      </div>
+
+      <!-- LT-MF3 -->
+      <div id="lt-mf3" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-MF3 — 3-Day Murchison Falls Safari</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$1,150</strong> per person (2 sharing)</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Kampala → Ziwa Rhino Sanctuary → Murchison Falls. Afternoon game drive.</li>
+          <li><strong>Day 2:</strong> Morning game drive + boat cruise to the base of the falls.</li>
+          <li><strong>Day 3:</strong> Visit top of the falls and return to Kampala.</li>
+        </ul>
+      </div>
+
+      <!-- LT-MF4 -->
+      <div id="lt-mf4" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-MF4 — 4-Day Murchison Falls Explorer</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$1,450</strong> per person (2 sharing)</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Transfer via Ziwa Rhinos to Murchison. Afternoon game drive.</li>
+          <li><strong>Day 2:</strong> Full day game drives on both sides of the Nile.</li>
+          <li><strong>Day 3:</strong> Boat cruise to the falls + top of the falls hike.</li>
+          <li><strong>Day 4:</strong> Morning activity and return to Kampala.</li>
+        </ul>
+      </div>
+
+      <!-- LT-KB4 -->
+      <div id="lt-kb4" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-KB4 — 4-Day Kibale Chimps & Bigodi</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$1,280</strong> per person (2 sharing) • Chimp permit extra</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Drive from Kampala to Kibale Forest area. Overnight.</li>
+          <li><strong>Day 2:</strong> Chimpanzee tracking in the morning. Afternoon free or crater lakes visit.</li>
+          <li><strong>Day 3:</strong> Bigodi Wetland Sanctuary community walk.</li>
+          <li><strong>Day 4:</strong> Return to Kampala.</li>
+        </ul>
+      </div>
+
+      <!-- LT-LM4 -->
+      <div id="lt-lm4" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-LM4 — 4-Day Lake Mburo Adventure</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$1,050</strong> per person (2 sharing)</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Drive to Lake Mburo National Park. Afternoon game drive.</li>
+          <li><strong>Day 2:</strong> Morning walking safari + afternoon boat ride on the lake.</li>
+          <li><strong>Day 3:</strong> Optional horseback safari or more game drives.</li>
+          <li><strong>Day 4:</strong> Morning activity and return to Kampala.</li>
+        </ul>
+      </div>
+
+      <!-- LT-RW5 -->
+      <div id="lt-rw5" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-RW5 — 5-Day Rwenzori Mountains Hiking</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$1,850</strong> per person (2 sharing)</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Transfer to Rwenzori / Nyakalengija. Briefing and overnight.</li>
+          <li><strong>Day 2–4:</strong> Guided trek on the Central Circuit (with porters). Mountain huts.</li>
+          <li><strong>Day 5:</strong> Descend and return to Kampala or Fort Portal.</li>
+        </ul>
+      </div>
+
+      <!-- LT-KD5 -->
+      <div id="lt-kd5" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-KD5 — 5-Day Kidepo Valley Wilderness</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$2,150</strong> per person (2 sharing)</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Long drive or flight to Kidepo Valley National Park. Afternoon game drive.</li>
+          <li><strong>Day 2–3:</strong> Full days of game drives in this remote wilderness.</li>
+          <li><strong>Day 4:</strong> Cultural visit to Karamojong community + game drive.</li>
+          <li><strong>Day 5:</strong> Return journey to Kampala.</li>
+        </ul>
+      </div>
+
+      <!-- LT-JN3 -->
+      <div id="lt-jn3" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-JN3 — 3-Day Jinja Source of the Nile</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$780</strong> per person (2 sharing)</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Drive to Jinja. Visit Source of the Nile and boat ride.</li>
+          <li><strong>Day 2:</strong> Optional white-water rafting, bungee or horseback. Free time.</li>
+          <li><strong>Day 3:</strong> Morning activity and return to Kampala.</li>
+        </ul>
+      </div>
+
+      <!-- LT-SS3 -->
+      <div id="lt-ss3" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-SS3 — 3-Day Sipi Falls & Mt Elgon</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$690</strong> per person (2 sharing)</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Drive to Sipi Falls area. Afternoon waterfall walk.</li>
+          <li><strong>Day 2:</strong> Coffee tour + longer hike around the falls / Mt Elgon foothills.</li>
+          <li><strong>Day 3:</strong> Morning views and return to Kampala.</li>
+        </ul>
+      </div>
+
+      <!-- LT-C7 -->
+      <div id="lt-c7" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-C7 — 7-Day Classic Uganda Circuit</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$2,850</strong> per person (2 sharing) • Permits extra</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Kampala → Kibale Forest</li>
+          <li><strong>Day 2:</strong> Chimpanzee tracking + Bigodi walk</li>
+          <li><strong>Day 3:</strong> Drive to Queen Elizabeth. Afternoon game drive</li>
+          <li><strong>Day 4:</strong> Game drive + Kazinga Channel boat</li>
+          <li><strong>Day 5:</strong> Drive to Bwindi</li>
+          <li><strong>Day 6:</strong> Gorilla trekking</li>
+          <li><strong>Day 7:</strong> Return to Kampala/Entebbe</li>
+        </ul>
+      </div>
+
+      <!-- LT-FW9 -->
+      <div id="lt-fw9" class="bg-white rounded-xl p-8 mb-8 shadow">
+        <h3 class="text-2xl font-bold text-green-700 mb-2">LT-FW9 — 9-Day Ultimate Uganda Circuit</h3>
+        <p class="text-gray-600 mb-4">Price: <strong>$3,950</strong> per person (2 sharing) • Permits extra</p>
+        <ul class="space-y-3 text-gray-700">
+          <li><strong>Day 1:</strong> Kampala → Ziwa Rhinos → Murchison Falls</li>
+          <li><strong>Day 2:</strong> Game drives + Nile boat cruise</li>
+          <li><strong>Day 3:</strong> Drive to Kibale</li>
+          <li><strong>Day 4:</strong> Chimpanzee tracking</li>
+          <li><strong>Day 5:</strong> Drive to Queen Elizabeth</li>
+          <li><strong>Day 6:</strong> Game drives + Kazinga Channel</li>
+          <li><strong>Day 7:</strong> Drive to Bwindi</li>
+          <li><strong>Day 8:</strong> Gorilla trekking</li>
+          <li><strong>Day 9:</strong> Drive via Lake Mburo (short game drive) → Kampala</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-black text-white py-12">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-4">Ready to Book Your Uganda Adventure?</h2>
+      <p class="mb-6 text-gray-300">Contact us today for availability and custom itineraries.</p>
+      <a href="booking.html" class="inline-block bg-green-600 hover:bg-green-700 text-white font-bold px-8 py-3 rounded-full transition">Book Now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-8">
+    <div class="max-w-7xl mx-auto px-4 text-center text-sm">
+      <p>© 2027 LILI TOURS AND TRAVEL • Kampala, Uganda</p>
+      <p class="mt-2">All safari packages are subject to availability and park regulations.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/256XXXXXXXXX" target="_blank" class="whatsapp-float" title="Chat with us on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 16 16">
+      <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+    </svg>
+  </a>
+
+</body>
+</html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -160,9 +639,8 @@
   <a href="https://wa.me/256751220183" target="_blank"
      class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-400 text-white p-4 rounded-full shadow-lg z-50 transition transform hover:scale-110">
     <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
-      <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.78-.114.133-.229.148-.426.05-.197-.1-.834-.308-1.587-.985-.587-.525-.984-1.176-1.1-1.373-.114-.198-.011-.304.088-.403.087-.088.197-.229.296-.346.1-.117.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.941.164-.464.164-.86.114-.941-.049-.084-.182-.133-.38-.232"/>
-    </svg>
-  </a>
+      </a>
 
-</body>
+</body
 </html>
+      <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.78-.114.133-.229.148-.426.05-.197-.1-.834-.308-1.587-.985-.587-.525-.984-1.176-1.1-1.373-.114-.198-.011-.304.088-.403.087-.088.197-.229.296-.346.1-.117.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.8
