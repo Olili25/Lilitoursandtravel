@@ -338,7 +338,8 @@
   <!-- Footer -->
   <footer class="bg-black border-t border-green-900 py-8">
     <div class="max-w-7xl mx-auto px-4 text-center text-gray-500 text-sm">
-      <p>© 2025 LILI TOURS AND TRAVEL. All rights reserved.</p>
+      <p>&copy; <span id="year"></span> LILI TOURS AND TRAVEL. All rights reserved.</p>
+      <script>document.getElementByid("year").textContent = new Date().getFullYear();</script>
       <p class="mt-2">Your Trusted Travel Partner in Uganda & Beyond 🇺🇬</p>
     </div>
   </footer>
