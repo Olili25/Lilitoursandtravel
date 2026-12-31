@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | LILI TOURS AND TRAVEL</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { black: '#0a0a0a', green: '#16a34a', darkgreen: '#15803d' }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-brand-black text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full bg-black/95 backdrop-blur z-50 border-b border-green-800">
+    <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-16">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="https://pbs.twimg.com/profile_images/2137498016772771840/gKD_U-nB.jpg" 
+             alt="LILI TOURS" class="h-10 w-10 rounded-full object-cover border-2 border-green-500">
+        <span class="font-bold tracking-wide">LILI TOURS & TRAVEL</span>
+      </a>
+      <div class="hidden md:flex space-x-8 text-sm font-medium">
+        <a href="index.html" class="hover:text-green-400">Home</a>
+        <a href="about.html" class="text-green-400">About</a>
+        <a href="destinations.html" class="hover:text-green-400">Destinations</a>
+        <a href="booking.html" class="hover:text-green-400">Booking</a>
+        <a href="contact.html" class="hover:text-green-400">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="pt-28 pb-12 bg-gray-950">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h1 class="text-3xl md:text-5xl font-bold mb-4 text-green-400">About LILI TOURS & TRAVEL</h1>
+      <p class="text-xl text-gray-300">Your Trusted Travel Partner in Uganda & Beyond</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="py-16">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="prose prose-invert max-w-none">
+        <p class="text-lg text-gray-300 leading-relaxed mb-8">
+          LILI TOURS AND TRAVEL is a Uganda-based travel company dedicated to creating unforgettable safari 
+          experiences, wildlife adventures, and customized holiday packages. Based in Kampala, we specialize 
+          in gorilla trekking, chimpanzee tracking, big-game safaris, and cultural experiences across the 
+          Pearl of Africa.
+        </p>
+
+        <p class="text-lg text-gray-300 leading-relaxed mb-8">
+          Whether you are a solo traveler, a couple on honeymoon, a family, or a group of friends, our 
+          experienced team designs itineraries that match your interests, budget, and travel style. We work 
+          with professional driver-guides, carefully selected lodges, and trusted partners to ensure every 
+          trip is safe, comfortable, and memorable.
+        </p>
+      </div>
+
+      <!-- Values -->
+      <div class="grid md:grid-cols-3 gap-8 mt-16">
+        <div class="bg-gray-900 p-6 rounded-2xl border border-green-900 text-center">
+          <div class="text-4xl mb-4">🦍</div>
+          <h3 class="text-xl font-bold mb-2 text-green-400">Wildlife Expertise</h3>
+          <p class="text-gray-400 text-sm">Specialists in gorilla trekking, chimpanzee tracking, and classic savannah safaris.</p>
+        </div>
+        <div class="bg-gray-900 p-6 rounded-2xl border border-green-900 text-center">
+          <div class="text-4xl mb-4">🤝</div>
+          <h3 class="text-xl font-bold mb-2 text-green-400">Personalized Service</h3>
+          <p class="text-gray-400 text-sm">Every itinerary is tailored. We listen first, then design the perfect journey for you.</p>
+        </div>
+        <div class="bg-gray-900 p-6 rounded-2xl border border-green-900 text-center">
+          <div class="text-4xl mb-4">🛡️</div>
+          <h3 class="text-xl font-bold mb-2 text-green-400">Safety & Reliability</h3>
+          <p class="text-gray-400 text-sm">Licensed guides, well-maintained vehicles, and 24/7 support during your trip.</p>
+        </div>
+      </div>
+
+      <!-- What we offer -->
+      <div class="mt-16">
+        <h2 class="text-2xl font-bold mb-6 text-green-400">What We Offer</h2>
+        <ul class="space-y-3 text-gray-300">
+          <li class="flex items-start gap-3">
+            <span class="text-green-400 mt-1">✓</span>
+            <span>Gorilla trekking in Bwindi Impenetrable Forest and Mgahinga</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-green-400 mt-1">✓</span>
+            <span>Chimpanzee tracking in Kibale Forest</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-green-400 mt-1">✓</span>
+            <span>Game drives in Murchison Falls, Queen Elizabeth, Lake Mburo & Kidepo</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-green-400 mt-1">✓</span>
+            <span>Boat safaris on the Nile and Kazinga Channel</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-green-400 mt-1">✓</span>
+            <span>Adventure activities in Jinja (rafting, bungee, kayaking)</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-green-400 mt-1">✓</span>
+            <span>Cultural experiences and community visits</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-green-400 mt-1">✓</span>
+            <span>Full holiday planning – transport, accommodation, permits & guides</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="mt-12 text-center">
+        <a href="booking.html" class="inline-block bg-green-600 hover:bg-green-500 text-white px-8 py-3 rounded-full font-semibold text-lg transition">
+          Start Planning Your Trip
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black border-t border-green-900 py-8 text-center text-gray-500 text-sm">
+    <p>© 2026 LILI TOURS AND TRAVEL • Kampala, Uganda 🇺🇬</p>
+    <p class="mt-2">Your Trusted Travel Partner in Uganda & Beyond</p>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/256751220183" 
+     target="_blank"
+     class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-400 text-white p-4 rounded-full shadow-lg z-50 flex items-center justify-center transition transform hover:scale-110"
+     title="Chat with us on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
+      <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.78-.114.133-.229.148-.426.05-.197-.1-.834-.308-1.587-.985-.587-.525-.984-1.176-1.1-1.373-.114-.198-.011-.304.088-.403.087-.088.197-.229.296-.346.1-.117.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.941.164-.464.164-.86.114-.941-.049-.084-.182-.133-.38-.232"/>
+    </svg>
+  </a>
+
+</body>
+</html>
