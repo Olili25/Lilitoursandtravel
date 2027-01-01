@@ -176,7 +176,7 @@
 
   <!-- Footer -->
   <footer class="bg-black border-t border-green-900 py-8 text-center text-gray-500 text-sm">
-    <p>© 2026 LILI TOURS AND TRAVEL • Kampala, Uganda 🇺🇬</p>
+    <p>© <span Id="year"></span> LILI TOURS AND TRAVEL • Kampala, Uganda 🇺🇬</p>
     <p class="mt-2">EXPLORE THE WORLD  EXPERIENCE MORE</p>
   </footer>
 
@@ -237,5 +237,9 @@
     });
   </script>
 
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+  
 </body>
 </html>
